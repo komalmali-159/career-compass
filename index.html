@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Compass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="left-nav">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#career-tool">Career Tool</a>
+  </nav>
+
+  <div class="logo">Career Compass</div>
+</header>
+
+<section class="hero" id="home">
+  <h1>Smart Career Guidance Platform</h1>
+  <p>Helping students choose careers, develop skills, and prepare for internships.</p>
+</section>
+
+<section id="features">
+  <h2 class="section-title">Platform Features</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Career Guidance</h3>
+      <p>Explore career paths based on skills and interests.</p>
+    </div>
+    <div class="card">
+      <h3>Course Suggestions</h3>
+      <p>Get recommended learning resources and courses.</p>
+    </div>
+    <div class="card">
+      <h3>Internship Help</h3>
+      <p>Find internship platforms for students.</p>
+    </div>
+  </div>
+</section>
+
+<section id="career-tool">
+  <h2 class="section-title">Choose Your Career</h2>
+
+  <div class="tool-box">
+    <select id="careerSelect">
+      <option value="">Select Career</option>
+      <option value="web">Web Development</option>
+      <option value="data">Data Analytics</option>
+      <option value="cyber">Cybersecurity</option>
+      <option value="resume">Resume Building</option>
+    </select>
+
+    <button onclick="showCareer()">Show Details</button>
+
+    <div id="result"></div>
+  </div>
+</section>
+
+<footer>
+  Career Compass | Hackathon Project
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
